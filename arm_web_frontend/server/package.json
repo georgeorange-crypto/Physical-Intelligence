@@ -1,0 +1,20 @@
+{
+  "name": "arm-sorter-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "DOFBOT sorting control centre: Express, WebSocket and MySQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check import-db.js",
+    "init-db": "node import-db.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.11.3",
+    "ws": "^8.18.0"
+  }
+}

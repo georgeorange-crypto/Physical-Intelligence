@@ -1,0 +1,40 @@
+{
+  "motion_time_scale": 0.8,
+  "pixel_mapping": {
+    "center_x_px": 320.0,
+    "image_bottom_y_px": 480.0,
+    "x_pixels_per_meter": 4000.0,
+    "y_pixels_per_meter": 3000.0,
+    "y_scale": 0.8,
+    "y_origin_m": 0.19
+  },
+  "offset_m": {
+    "x": 0.002,
+    "y": 0.002
+  },
+  "grasp_z_m": 0.0,
+  "grasp_joint_offset_deg": [0.0, 4.0, 0.0, 0.0, 0.0],
+  "class_joint_offset_deg": {
+    "red": [0.0, 0.0, 0.0, 0.0, 0.0],
+    "blue": [0.0, 0.0, 0.0, 0.0, 0.0],
+    "green": [0.0, 0.0, 0.0, 0.0, 0.0],
+    "yellow": [0.0, 0.0, 0.0, 3.0, 0.0]
+  },
+  "gripper": {
+    "open_angle": 60,
+    "close_angle": 135,
+    "move_ms": 500,
+    "open_wait_s": 1.0,
+    "close_wait_s": 2.0,
+    "target_settle_s": 1.2,
+    "close_confirm_min_angle": 70,
+    "close_attempts": 2
+  },
+  "safe_centre_pose": [90, 80, 50, 50, 265],
+  "bin_poses": {
+    "red": [45, 50, 20, 60, 265],
+    "blue": [27, 75, 0, 50, 265],
+    "green": [147, 75, 0, 50, 265],
+    "yellow": [133, 50, 20, 60, 265]
+  }
+}

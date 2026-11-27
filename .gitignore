@@ -34,4 +34,12 @@ checkpoints/
 .vscode/
 .idea/
 .DS_Store
+._*
 Thumbs.db
+
+# Imported ArmVision / ROS workspace generated content
+**/node_modules/
+**/install/
+**/log/
+**/target/
+**/robot_web.env

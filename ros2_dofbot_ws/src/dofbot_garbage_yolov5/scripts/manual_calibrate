@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -e
+
+if [ -n "${CONDA_PREFIX:-}" ] && [ -x "${CONDA_PREFIX}/bin/python" ]; then
+    PYTHON_BIN="${CONDA_PREFIX}/bin/python"
+elif [ -x "/root/miniconda3/envs/ros-arm-env/bin/python" ]; then
+    PYTHON_BIN="/root/miniconda3/envs/ros-arm-env/bin/python"
+else
+    PYTHON_BIN="$(command -v python3)"
+fi
+
+exec "${PYTHON_BIN}" -m dofbot_garbage_yolov5.manual_calibrate "$@"

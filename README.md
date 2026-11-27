@@ -2,6 +2,11 @@
 
 面向 Hiwonder 六关节机械臂的硬件隔离型视觉-语言-动作（VLA）软件栈。项目当前重点是建立可重复的接口、任务、数据与策略评估流程：默认运行在确定性的模拟机械臂上，可通过 RPC 接口连接独立服务；LeRobot 插件和 ACT / SmolVLA 适配器提供数据及模型集成入口。
 
+仓库同时包含已经完成实机联调的 `arm_web_frontend/` 管理系统和
+`ros2_dofbot_ws/` Atlas 机械臂工作区。它们是独立的硬件部署层，不会被
+`src/robot_vla` 应用包直接导入；部署说明见
+[`docs/armvision-system.md`](docs/armvision-system.md)。
+
 > **当前验证边界：** mock、RPC 合约、LeRobot 插件 / 数据集，以及 ACT 和 SmolVLA 的有限模型冒烟流程已在项目记录中验证。真实机械臂、相机、标定、物理安全范围、真实数据训练和 sim-to-real 均未由这些验证证明。模型冒烟结果不代表任务能力，也不能直接下发到机械臂。
 
 ## 项目能力
